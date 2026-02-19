@@ -1,0 +1,170 @@
+body {
+  margin: 0;
+  font-family: 'Georgia', serif;
+  background: linear-gradient(to bottom, #1a001f, #3b003b);
+  color: white;
+  text-align: center;
+}
+
+
+
+/* LETTER */
+.letter-section {
+  padding: 80px 20px;
+}
+
+.letter-box {
+  max-width: 700px;
+  margin: auto;
+  background: rgba(255,255,255,0.1);
+  padding: 40px;
+  border-radius: 25px;
+  backdrop-filter: blur(10px);
+  line-height: 1.8;
+  font-size: 1.1rem;
+}
+
+/* POETRY */
+.poetry-section {
+  padding: 80px 20px;
+}
+
+.poetry-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  max-width: 900px;
+  margin: 40px auto;
+}
+
+.poem-card {
+  background: rgba(36, 97, 128, 0.08);
+  padding: 25px;
+  border-radius: 20px;
+  font-style: italic;
+  transition: transform 0.3s ease;
+}
+
+.poem-card:hover {
+  transform: translateY(-5px);
+}
+
+/* HUG */
+.hug-section {
+  padding: 80px 20px;
+}
+
+#hugBtn {
+  padding: 14px 30px;
+  border-radius: 30px;
+  border: none;
+  background: #ff66b2;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.hug-modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.85);
+  justify-content: center;
+  align-items: center;
+}
+
+.hug-content {
+  background: white;
+  padding: 30px;
+  border-radius: 25px;
+  text-align: center;
+  color: black;
+}
+
+.hug-content img {
+  width: 250px;
+  border-radius: 20px;
+}
+.different{
+    background:linear-gradient(135deg,#8a5862,#ffe0e9);
+    padding:80px 20px;
+}
+
+.different h2{
+    margin-bottom:40px;
+}
+
+.different-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+    max-width:1000px;
+    margin:auto;
+}
+
+.different-card{
+    background:rgb(212, 166, 76);
+    padding:30px;
+    border-radius:25px;
+    box-shadow:0 8px 25px rgba(0,0,0,0.08);
+    transition:0.4s;
+}
+
+.different-card:hover{
+    transform:translateY(-10px) scale(1.02);
+}
+
+.different-card h3{
+    margin-bottom:15px;
+    color:#b03060;
+}
+.creator{
+    background:#25747a;
+    padding:80px 20px;
+}
+
+.creator-intro{
+    max-width:600px;
+    margin:15px auto 40px;
+    font-size:18px;
+}
+
+.insta-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:30px;
+    max-width:1000px;
+    margin:auto;
+}
+
+.insta-card{
+    background:#872948;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+    transition:0.4s;
+}
+
+.insta-card:hover{
+    transform:translateY(-8px);
+}
+
+.insta-card img{
+    width:100%;
+    height:320px;
+    object-fit:cover;
+}
+
+.insta-caption{
+    padding:20px;
+}
+
+.creator-ending{
+    margin-top:50px;
+    font-size:20px;
+    font-family:'Playfair Display',serif;
+}
+.hidden-proposal{
+    display:none;
+    margin-top:40px;
+}
